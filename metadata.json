@@ -1,0 +1,6 @@
+{
+  "name": "Kwangwoon Gosu",
+  "description": "광운고수 - 인두기를 피해 살아남는 스릴 넘치는 탄막 피하기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
